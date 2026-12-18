@@ -2,7 +2,7 @@ from setuptools import setup
 
 setup(
     name="primelist_lib",
-    version="1.1",
+    version="1.2",
     packages=["primelist"],
     url="",
     license="",
